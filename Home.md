@@ -5,8 +5,8 @@ Arduino `Client`, so it works with plain TCP (port 53) and TLS (port 853).
 
 ## Pages
 
-- [`TinyDNSClient`](https://pschatzmann.github.io/TinyDNS/class_tiny_d_n_s_client.html) ([guide](TinyDNSClient)): resolving A and AAAA records from an Arduino.
-- [`TinyDNSServer`](https://pschatzmann.github.io/TinyDNS/class_tiny_d_n_s_server.html) ([guide](TinyDNSServer)): a caching DNS server with a static host table.
+- [`TinyDNSClient`](TinyDNSClient): resolving A and AAAA records from an Arduino.
+- [`TinyDNSServer`](TinyDNSServer): a caching DNS server with a static host table.
 - [Configuration](Configuration): compile-time options, cache sizing, and PSRAM.
 - [Testing](Testing): building and running the host-side unit tests.
 
