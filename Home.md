@@ -1,1 +1,20 @@
-Welcome to the TinyDNS wiki!
+# TinyDNS Wiki
+
+TinyDNS is a header-only DNS library for Arduino. It sends DNS over any
+Arduino `Client`, so it works with plain TCP (port 53) and TLS (port 853).
+
+## Pages
+
+- [TinyDNSClient](TinyDNSClient): resolving A and AAAA records from an Arduino.
+- [TinyDNSServer](TinyDNSServer): a caching DNS server with a static host table.
+- [Configuration](Configuration): compile-time options, cache sizing, and PSRAM.
+- [Testing](Testing): building and running the host-side unit tests.
+
+API reference is generated from the source with Doxygen:
+<https://pschatzmann.github.io/TinyDNSClient/>.
+
+## Migrating from earlier versions
+
+The resolver class was called `DNSResolver` and is now `TinyDNSClient`.
+`using DNSResolver = TinyDNSClient;` is kept, so existing code still
+compiles. Use `#include <TinyDNS.h>` as the entry point.
