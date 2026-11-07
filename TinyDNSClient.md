@@ -1,6 +1,6 @@
-# TinyDNSClient
+# [`TinyDNSClient`](https://pschatzmann.github.io/TinyDNS/class_tiny_d_n_s_client.html)
 
-`TinyDNSClient` resolves hostnames by sending a DNS query over a generic
+[`TinyDNSClient`](https://pschatzmann.github.io/TinyDNS/class_tiny_d_n_s_client.html) resolves hostnames by sending a DNS query over a generic
 Arduino `Client`. Each lookup opens a connection, sends the query, reads
 the answer, and closes the connection.
 

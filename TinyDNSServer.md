@@ -1,11 +1,11 @@
-# TinyDNSServer
+# [`TinyDNSServer`](https://pschatzmann.github.io/TinyDNS/class_tiny_d_n_s_server.html)
 
-`TinyDNSServer` answers DNS queries that arrive over TCP. It checks three
+[`TinyDNSServer`](https://pschatzmann.github.io/TinyDNS/class_tiny_d_n_s_server.html) answers DNS queries that arrive over TCP. It checks three
 sources in order:
 
-1. The static **host table** (`TinyDNSHost` entries).
+1. The static **host table** ([`TinyDNSHost`](https://pschatzmann.github.io/TinyDNS/struct_tiny_d_n_s_host.html) entries).
 2. The **LRU cache** of earlier answers.
-3. The **upstream** `TinyDNSClient`, whose answers are stored in the cache.
+3. The **upstream** [`TinyDNSClient`](https://pschatzmann.github.io/TinyDNS/class_tiny_d_n_s_client.html), whose answers are stored in the cache.
 
 ## Basic setup
 
