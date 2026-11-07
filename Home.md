@@ -11,7 +11,7 @@ Arduino `Client`, so it works with plain TCP (port 53) and TLS (port 853).
 - [Testing](Testing): building and running the host-side unit tests.
 
 API reference is generated from the source with Doxygen:
-<https://pschatzmann.github.io/TinyDNSClient/>.
+<https://pschatzmann.github.io/TinyDNS/annotated.html>.
 
 ## Migrating from earlier versions
 
