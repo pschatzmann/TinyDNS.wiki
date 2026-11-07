@@ -1,5 +1,3 @@
-# Testing
-
 The unit tests run on the development machine with CMake. They do not need
 an Arduino toolchain.
 

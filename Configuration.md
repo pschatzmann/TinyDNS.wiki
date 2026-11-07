@@ -1,5 +1,3 @@
-# Configuration
-
 Settings can be changed at compile time with defines, or at runtime with
 methods on the client and server.
 

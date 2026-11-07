@@ -1,5 +1,3 @@
-# [`TinyDNSServer`](https://pschatzmann.github.io/TinyDNS/class_tiny_d_n_s_server.html)
-
 [`TinyDNSServer`](https://pschatzmann.github.io/TinyDNS/class_tiny_d_n_s_server.html) answers DNS queries that arrive over TCP. It checks three
 sources in order:
 
