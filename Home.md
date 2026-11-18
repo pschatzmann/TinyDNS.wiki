@@ -7,6 +7,7 @@ Arduino `Client`, so it works with plain TCP (port 53) and TLS (port 853).
 
 - [`TinyDNSClient`](TinyDNSClient): resolving A and AAAA records from an Arduino.
 - [`TinyDNSServer`](TinyDNSServer): a caching DNS server with a static host table.
+- [Ad blocking](AdBlocking): blocking unwanted domains with RAM rules or a compressed flash store.
 - [Configuration](Configuration): compile-time options, cache sizing, and PSRAM.
 - [Testing](Testing): building and running the host-side unit tests.
 
